@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tidio Live Support Button</title>
+  <style>
+    #liveSupportBtn {
+      position: fixed;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      background-color: #ff0000;
+      color: white;
+      border: none;
+      padding: 20px 30px;
+      font-size: 22px;
+      font-weight: bold;
+      cursor: pointer;
+      border-top-right-radius: 12px;
+      border-bottom-right-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      z-index: 1000;
+      transition: background-color 0.3s ease;
+      white-space: nowrap;
+    }
+
+    #liveSupportBtn:hover {
+      background-color: #cc0000;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="liveSupportBtn">Live Support</button>
+
+  <script src="https://code.tidio.co/b0cashcuuscgyqjp9igx6fxjadmmwrfk.js" async></script>
+
+  <script>
+    document.getElementById('liveSupportBtn').addEventListener('click', function() {
+      if (window.tidioChatApi) {
+        window.tidioChatApi.open();
+      } else {
+        alert("Live chat is loading, please wait a moment...");
+      }
+    });
+  </script>
+
+</body>
+</html>
